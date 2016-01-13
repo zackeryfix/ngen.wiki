@@ -32,7 +32,7 @@ int main(const char** args, int argc) {
 
 The differences between each piece of code is obvious, but behind the scenes these two pieces of code do the exact same transformations.  Maybe not the same way, but the resulting state of the application is the same in both examples.  Look at this code as if it were the first time you have ever seen C++ source code.  The standard library hurts the learning curve of C++ by using "meaningless" acronyms to declare its API.  It took me a while to understand the C++ syntax because it was hard to understand the standard library.  Think about the `std` namespace from a first-time developer perspective; nobody wants an `std`, and look at `std::cout`; "What is that?", one might ask.  
 
-With the Ngen Framework, you will be reading your algorithms instead of reading your code.  This will become more clear to you the more you take advantage of this great project.
+With the Ngen Framework, you will be reading your algorithms instead of reading your code.  This will become more clear to you the more you take advantage of this great project.   Along with making the API easy to understand from first glance, I wanted to place restrictions on the C++ language to reduce complexities that arise from the overuse of language features, such as template meta-programming, polymorphism, and multidimensional pointer depths.  Obviously, I cannot change the C++ standard, but I can standardize a set of programming rules to follow when using the Ngen Framework; NPSC++.
 
 ### Feature Set ###
 
