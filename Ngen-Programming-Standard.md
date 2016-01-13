@@ -10,7 +10,7 @@ Example:
 ```c++
 T* pointer; // acceptable
 T** pointer; // not-acceptable use Ngen::Array<T*>
-T*** pointer; // not-acceptable use Ngen::Array<Ngen::Array<T*> >
+T*** pointer; // not-acceptable use Ngen::Array<T*>*
 ```
 ----
 #### Rule.0002 _Readable naming-convention_ ####
