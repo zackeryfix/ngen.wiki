@@ -34,7 +34,7 @@ The differences between each piece of code is obvious, but behind the scenes the
 
 With the Ngen Framework, you will be reading your algorithms instead of reading your code.  This will become more clear to you the more you take advantage of this great project.   Along with making the API easy to understand from first glance, I wanted to place restrictions on the C++ language to reduce complexities that arise from the overuse of language features, such as template meta-programming, polymorphism, and multidimensional pointer depths.  Obviously, I cannot change the C++ standard, but I can standardize a set of programming rules to follow when using the Ngen Framework; [NPSC++](https://github.com/zackeryfix/ngen/wiki/Ngen-Programming-Standard).
 
-### Feature Set ###
+### Feature Set (See [milestones](https://github.com/zackeryfix/ngen/milestones)###
 
 Currently, the Ngen Framework has many libraries that will be slammed full reusable code features.  The primary goal is to offer a feature-rich API for C++ developers that working on the next-generation of applications.  This includes low-level system drivers, high-performance games, accurate simulations, and even web-services and websites. 
 
