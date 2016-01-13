@@ -1,4 +1,4 @@
-## Ngen Framework - How it started ##
+## Ngen Framework ##
 I started this framework after my attempts to create a standard kernel API for a pet operating system that I was developing.  I wanted this OS to have an API that with a low learning-curve, and any generated code had be easier to follow than existing system APIs.  I decided that instead of using meaningless, cryptic and confusing acronyms, the framework APIs would use human readable words.  This allows you to understand your code no different than you can understand this sentence.  Without using acronyms in my API, you can focus on teaching the concepts of behind the algorithms rather than the unclear definition of a new word.   
 
 Take the following two _Hello World!_ examples; one using the standard C++ library, and one using the Ngen C++ Framework:
@@ -34,7 +34,7 @@ The differences between each piece of code is obvious, but behind the scenes the
 
 With the Ngen Framework, you will be reading your algorithms instead of reading your code.  This will become more clear to you the more you take advantage of this great project.
 
-## Feature Set ##
+### Feature Set ###
 
 Currently, the Ngen Framework has many libraries that will be slammed full reusable code features.  The primary goal is to offer a feature-rich API for C++ developers that working on the next-generation of applications.  This includes low-level system drivers, high-performance games, accurate simulations, and even web-services and websites. 
 
