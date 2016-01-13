@@ -1,7 +1,7 @@
 # What is the NGEN project? #
 This project is an amazing development effort to provide a powerful suite tools and high-level libraries to the C++ programming language.  There are three phases, and several post-projects to this entire project:
 
-#### Phase 1: Ngen Framework ####
+#### Phase 1: [Ngen Framework](https://github.com/zackeryfix/ngen/wiki/Ngen-Framework) ####
 This consist of several decoupled libraries that offer a feature rich and complete C++ API for the rapid development of modern software applications; such as games, simulations, websites, and even complete operating systems.  These libraries are primarily focused around the current and upcoming C++ standard, but each library will have a C API that can be used as a wrapper into other languages.  
 
 #### Phase 2: Ngen Vui ####
