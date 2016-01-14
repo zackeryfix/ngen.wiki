@@ -17,6 +17,7 @@ ukn["print_what"].method(null);
 // 100
 // uint
 
+----
 ```c#
 dynamic ukn = new ExpandoObject();
 ukn.print_what = (Action)(() => System.Console.WriteLine(ukn.mWhat));
