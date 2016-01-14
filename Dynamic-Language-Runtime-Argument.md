@@ -1,4 +1,4 @@
-C++ can emulate dynamic behavior in the same way that C# emulates dynamic behavior; they both (with extension) use a layer enabling the runtime evaluation of type information that was unknown at compile time.  The syntax of both languages are different; C++ syntax _is different_ than the C# syntax, but C# syntax is also different than any other "dynamic" language syntax.  In turn, don't expect the same semantics in all languages to invoke this dynamic behavior..  Preprocessing and compiling dynamic C# into an IL disassembly project will probably give hints as to what I am trying to explain here.  The proof is in the concept below (which is feasible with my current progress):
+C++ can emulate dynamic behavior in the same way that C# emulates dynamic behavior; they both (with extension) use a layer enabling the runtime evaluation of type information that was unknown at compile time.  The syntax of both the C++ and C# languages are different; C++ syntax _is different_ than the C# syntax, but C# syntax is also different than any other "dynamic" language syntax.  In turn, don't expect the same semantics in all languages to invoke this dynamic behavior..  Preprocessing and compiling dynamic C# into an IL disassembly project will probably give hints as to what I am trying to explain here.  The proof is in the concept below (which is feasible with my current progress):
 
 ```c++
 dynamic ukn = { 
@@ -32,7 +32,7 @@ ukn.print_what();
 // 100
 // System.Int32
 ```
-C# is cleaner looking, less sloppy and less error prone, but you probably make more errors using IL and C++ is similar to the IL that C# is compiled into beofre becoming machine code.  Because C++ has a flexible legacy syntax for low-level preprocessing, the language semantics can be extended so you can also achieve a touch of syntatic sugar...
+C# is cleaner looking, less sloppy and less error prone, but you probably make more errors using IL and C++ is similar to the IL that C# is compiled into before becoming machine code.  Because C++ has a flexible legacy syntax for low-level preprocessing, the language semantics can be extended so you can also achieve a touch of syntactic sugar...
 
 ```c++
 dynamic ukn = {
