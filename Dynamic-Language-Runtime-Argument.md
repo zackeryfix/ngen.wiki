@@ -39,7 +39,7 @@ C# is cleaner looking, less sloppy and less error prone, but you probably make m
 dynamic ukn = {
   method_begin(print_what, { 
      Console::WriteLine(_this.field(mWhat)); 
-  } method_end,
+  }),
   field_info(mWhat, "Hello World")
 };
 
