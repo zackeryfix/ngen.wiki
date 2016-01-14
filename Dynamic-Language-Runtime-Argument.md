@@ -1,5 +1,6 @@
 C++ can emulate dynamic behavior in the same way that C# emulates dynamic behavior; they both (with extension) use a layer enabling the runtime evaluation of type information that was unknown at compile time.  The syntax of both the C++ and C# languages are different; C++ syntax _is different_ than the C# syntax, but C# syntax is also different than any other "dynamic" language syntax.  In turn, don't expect the same semantics in all languages to invoke this dynamic behavior..  Preprocessing and compiling dynamic C# into an IL disassembly project will probably give hints as to what I am trying to explain here.  The proof is in the concept below (which is feasible with my current progress):
 
+C++
 ```c++
 dynamic ukn = { 
    (unknown) method_info ("print_what", [] (dynamic  _this, dynamic* params) {
@@ -16,8 +17,8 @@ ukn["print_what"].method(null);
 // output: 
 // 100
 // uint
-
-----
+```
+C#
 ```c#
 dynamic ukn = new ExpandoObject();
 ukn.print_what = (Action)(() => System.Console.WriteLine(ukn.mWhat));
